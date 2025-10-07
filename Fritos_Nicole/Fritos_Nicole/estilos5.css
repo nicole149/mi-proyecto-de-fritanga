@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #fff;
+}
+    .logo {
+      max-width: 250px; 
+      width: 100%;
+      height: auto; 
+    }
+.navega {
+  background-color: #7b1214;
+  padding: 25px; 
+ 
+}
+.navega .nav-link,
+.navega .navbar-brand {
+  color: #fff ;
+}
+.nav-link {
+  color: white;
+  position: relative;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #ffcccc;
+}
+
+.nav-link.active {
+  color: #ffcccc;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+body {
+    background: #7b1214 ;
+}
+footer {
+    padding: 30px;
+    color: #000;
+    background: #fff;
+
+}
+.banner {
+      width: 100%;
+      height: 60vh;
+      object-fit: cover;
+      display: block;
+    }
+
+   
+    .contact-section {
+      background-color: #730018;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .contact-section h2 {
+      margin-bottom: 30px;
+      font-weight: 500;
+    }
+
+    .form-control {
+      background-color: #dcd8c0;
+      border: none;
+      border-radius: 0;
+      margin-bottom: 15px;
+      color: #000;
+      font-size: 16px;
+    }
+
+    .form-control::placeholder {
+      color: #333;
+    }
+
+    .btn-estilo {
+      background-color: #000;
+      color: #fff;
+      border: 1px solid #000;
+      border-radius: 0;
+      padding: 10px 40px;
+      transition: 0.3s;
+    }
+
+    .btn-estilo:hover {
+      background-color: #a00000;
+      border-color: #a00000;
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 450px;
+      border: 0;
+      display: block;
+    }
